@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blogs &amp; Cybersecurity Insights Australia | Gravitric</title>
+  <meta name="description" content="Practical insights for a more secure business. Read 12 Australian cybersecurity guides on ASD Essential Eight, vulnerability assessments, email security, WordPress hardening, backups, and cloud resilience.">
+  <link rel="icon" type="image/png" href="./assets/images/gravitric-mark.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div class="scroll-progress" aria-hidden="true"><div class="scroll-progress__bar" id="scrollProgressBar"></div></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-lockup" aria-label="Gravitric Home"><img src="./assets/images/gravitric-mark.png" alt="" class="brand-lockup__mark" width="36" height="36"><span class="brand-lockup__wordmark">GRAVITRIC</span></a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="about-us.html" class="nav-link">About Us</a></li>
+          <li class="nav-item" data-dropdown>
+            <button type="button" class="nav-link nav-dropdown-trigger" aria-expanded="false" aria-controls="servicesMegaMenu">Services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+            <div class="mega-menu" id="servicesMegaMenu" role="region" aria-label="Cybersecurity Services">
+              <div class="mega-menu__header"><span class="mono-tag">Cybersecurity &amp; Advisory</span><a href="cybersecurity-services.html" class="btn-ghost">View All Services →</a></div>
+              <div class="mega-menu__grid">
+                <a href="cybersecurity-services.html" class="mega-link"><span class="mega-link__title">Cybersecurity Services Hub</span><span class="mega-link__desc">Full risk-reduction roadmap and engagement process.</span></a>
+                <a href="website-security.html" class="mega-link"><span class="mega-link__title">Website &amp; WordPress Security</span><span class="mega-link__desc">Hardening, TLS headers, CMS &amp; plugin risk reviews.</span></a>
+                <a href="email-security.html" class="mega-link"><span class="mega-link__title">Business Email Security</span><span class="mega-link__desc">Microsoft 365, Google Workspace, MFA, SPF, DKIM &amp; DMARC.</span></a>
+                <a href="vulnerability-assessment.html" class="mega-link"><span class="mega-link__title">Vulnerability Assessment</span><span class="mega-link__desc">Scoped scanning, validation &amp; prioritised remediation.</span></a>
+                <a href="backup-data-protection.html" class="mega-link"><span class="mega-link__title">Backup &amp; Data Protection</span><span class="mega-link__desc">Immutable storage, restore testing, RTO &amp; RPO planning.</span></a>
+                <a href="security-awareness.html" class="mega-link"><span class="mega-link__title">Security Awareness Training</span><span class="mega-link__desc">Practical phishing &amp; BEC coaching for Australian teams.</span></a>
+                <a href="advanced-cybersecurity.html" class="mega-link"><span class="mega-link__title">Advanced Cybersecurity &amp; Pentesting</span><span class="mega-link__desc">Penetration testing, cloud security &amp; GRC readiness.</span></a>
+              </div>
+            </div>
+          </li>
+          <li class="nav-item"><a href="industries.html" class="nav-link">Industries</a></li>
+          <li class="nav-item"><a href="blogs.html" class="nav-link" aria-current="page">Blogs</a></li>
+          <li class="nav-item"><a href="faq.html" class="nav-link">FAQ</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <a href="contact.html" class="btn btn-primary btn-sm">Book Consultation</a>
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer__backdrop" id="drawerBackdrop"></div>
+    <aside class="mobile-drawer__panel" aria-label="Mobile Navigation">
+      <div class="mobile-drawer__top"><span class="brand-lockup__wordmark">GRAVITRIC</span><button type="button" class="nav-toggle" style="display:inline-flex" id="drawerClose" aria-label="Close menu">✕</button></div>
+      <ul class="mobile-drawer__list">
+        <li><a href="index.html" class="mobile-drawer__link">Home</a></li>
+        <li><a href="about-us.html" class="mobile-drawer__link">About Us</a></li>
+        <li><a href="cybersecurity-services.html" class="mobile-drawer__link">Cybersecurity Services</a><div class="mobile-drawer__sub"><a href="website-security.html">Website &amp; WordPress Security</a><a href="email-security.html">Business Email Security</a><a href="vulnerability-assessment.html">Vulnerability Assessment</a><a href="backup-data-protection.html">Backup &amp; Data Protection</a><a href="security-awareness.html">Security Awareness Training</a><a href="advanced-cybersecurity.html">Advanced Cybersecurity &amp; Pentesting</a></div></li>
+        <li><a href="industries.html" class="mobile-drawer__link">Industries</a></li>
+        <li><a href="blogs.html" class="mobile-drawer__link" aria-current="page">Blogs &amp; Insights</a></li>
+        <li><a href="faq.html" class="mobile-drawer__link">FAQ</a></li>
+        <li><a href="contact.html" class="mobile-drawer__link">Contact</a></li>
+        <li><a href="legal.html" class="mobile-drawer__link">Legal &amp; Compliance</a></li>
+      </ul>
+      <a href="contact.html" class="btn btn-primary" style="margin-top:auto;">Book a Security Consultation</a>
+    </aside>
+  </div>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero-subpage">
+      <div class="container hero-subpage__grid">
+        <div>
+          <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Blogs &amp; Insights</span></nav>
+          <span class="eyebrow hero-animate">Australian Security Insights</span>
+          <h1 class="hero-animate hero-animate-d1">Practical Insights for a More Secure <span class="serif-accent">Business</span></h1>
+          <p class="lead hero-animate hero-animate-d2">
+            Practical insights for a more secure business written specifically for Australian leaders, operations managers, and technical teams — scroll step by step through our flagship briefings below or browse all 12 articles.
+          </p>
+        </div>
+        <div class="btn-group hero-animate hero-animate-d2">
+          <a href="#insightsLibrary" class="btn btn-secondary">Browse All 12 Articles ↓</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sequential Scroll Briefing ("one scroll animation after second scroll next animation") -->
+    <section class="section section--slate" id="sequentialBriefing" aria-label="Sequential Scroll Briefing">
+      <div class="container">
+        <div class="section-header" data-reveal="fade-up">
+          <div>
+            <span class="eyebrow">Sequential Scroll Briefing</span>
+            <h2>Step Through Six Core <span class="serif-accent">Priorities</span></h2>
+          </div>
+          <p class="lead">Scroll gently from stage to stage — each scroll advances the briefing rail, visual preview, and tactical takeaway in sequence.</p>
+        </div>
+
+        <div class="briefing-stage-wrap">
+          <!-- Left Sticky Telemetry Stage -->
+          <aside class="briefing-sticky" aria-live="polite">
+            <div class="briefing-sticky__head">
+              <span class="mono-tag" id="briefingCounter">STAGE 01 / 06</span>
+              <span class="mono-tag mono-tag--cyan" id="briefingCategory">Essential Eight &amp; GRC</span>
+            </div>
+
+            <div class="briefing-rail" role="group" aria-label="Briefing Stage Progress">
+              <button type="button" class="briefing-dot is-active" aria-label="Jump to Stage 01" aria-pressed="true"></button>
+              <button type="button" class="briefing-dot" aria-label="Jump to Stage 02" aria-pressed="false"></button>
+              <button type="button" class="briefing-dot" aria-label="Jump to Stage 03" aria-pressed="false"></button>
+              <button type="button" class="briefing-dot" aria-label="Jump to Stage 04" aria-pressed="false"></button>
+              <button type="button" class="briefing-dot" aria-label="Jump to Stage 05" aria-pressed="false"></button>
+              <button type="button" class="briefing-dot" aria-label="Jump to Stage 06" aria-pressed="false"></button>
+            </div>
+
+            <div class="briefing-sticky__visual" id="briefingVisualWrap">
+              <img src="./assets/images/blog-essential-eight.png" alt="Eight precision-aligned brushed gold monolith blades representing the ASD Essential Eight framework" id="briefingImage">
+            </div>
+
+            <h3 id="briefingTitle" style="font-size: 1.18rem; margin-bottom: 8px; line-height: 1.25;">What Is the Essential Eight and How Australian SMEs Can Start Practically</h3>
+            <p class="text-muted" id="briefingSummary" style="font-size: 0.9rem; margin-bottom: 12px; line-height: 1.55;">A grounded roadmap for Australian organisations adopting the Australian Signals Directorate Essential Eight without overwhelming internal teams.</p>
+
+            <div style="padding: 10px 12px; border-radius: var(--radius-xs); background: rgba(201, 166, 91, 0.08); border-left: 2px solid var(--gold); font-size: 0.84rem; color: var(--text-primary); line-height: 1.48;">
+              <strong style="color: var(--gold-bright); display:block; font-size:0.7rem; font-family:var(--font-mono); letter-spacing:0.08em; margin-bottom:3px;">KEY TAKEAWAY</strong>
+              <span id="briefingTakeaway">Start with Maturity Level One fundamentals: multi-factor authentication, timely patching, restricted admin privileges, and tested offline backups.</span>
+            </div>
+
+            <div class="briefing-controls">
+              <button type="button" class="btn btn-primary btn-sm" id="briefingReadBtn" data-open-article="essential-eight-guide">Read Full Briefing</button>
+              <div style="display:flex; gap:8px;">
+                <button type="button" class="btn btn-secondary btn-sm" id="briefingPrevBtn" disabled>Prev ↑</button>
+                <button type="button" class="btn btn-secondary btn-sm" id="briefingNextBtn">Next Story ↓</button>
+              </div>
+            </div>
+          </aside>
+
+          <!-- Right Sequential Scroll Trigger Panels -->
+          <div class="briefing-scroll-track">
+            <article class="briefing-step is-active" data-stage="0">
+              <span class="briefing-step__num">STAGE 01 · ASD BASELINE HYGIENE</span>
+              <h3>Practical Baseline Controls for Australian SMEs</h3>
+              <ul class="check-list" style="margin: 12px 0 14px;">
+                <li><span class="check-list__icon" aria-hidden="true">✓</span><span>Enforce app-based MFA across M365, VPNs, and admin portals first.</span></li>
+                <li><span class="check-list__icon" aria-hidden="true">✓</span><span>Separate everyday user logins from privileged admin rights.</span></li>
+                <li><span class="check-list__icon" aria-hidden="true">✓</span><span>Establish a 48-hour critical patching cadence on public apps.</span></li>
+              </ul>
+              <div class="btn-group">
+                <button type="button" class="btn btn-secondary btn-sm" data-open-article="essential-eight-guide">Open Article</button>
+                <a href="cybersecurity-services.html" class="btn-ghost">Cybersecurity Services →</a>
+              </div>
+            </article>
+
+            <article class="briefing-step" data-stage="1">
+              <span class="briefing-step__num">STAGE 02 · SCOPING THE RIGHT TEST</span>
+              <h3>Broad Visibility First vs Deep Manual Exploitation</h3>
+              <ul class="check-list" style="margin: 12px 0 14px;">
+                <li><span class="check-list__icon" aria-hidden="true">✓</span><span>Run a vulnerability assessment first to clear known CVEs and surface misconfigurations.</span></li>
+                <li><span class="check-list__icon" aria-hidden="true">✓</span><span>Reserve penetration testing for custom portals, APIs, or enterprise buyer reviews.</span></li>
+                <li><span class="check-list__icon" aria-hidden="true">✓</span><span>Always schedule a post-remediation retest window.</span></li>
+              </ul>
+              <div class="btn-group">
+                <button type="button" class="btn btn-secondary btn-sm" data-open-article="va-vs-pentest">Open Article</button>
+                <a href="vulnerability-assessment.html" class="btn-ghost">Vulnerability Assessment →</a>
+              </div>
+            </article>
+
+            <article class="briefing-step" data-stage="2">
+              <span class="briefing-step__num">STAGE 03 · STOPPING INVOICE FRAUD</span>
+              <h3>Closing Inbox Takeover &amp; Spoofing Pathways</h3>
+              <ul class="check-list" style="margin: 12px 0 14px;">
+                <li><span class="check-list__icon" aria-hidden="true">✓</span><span>Disable legacy POP, IMAP, and SMTP AUTH protocols bypassing MFA.</span></li>
+                <li><span class="check-list__icon" aria-hidden="true">✓</span><span>Audit mailbox forwarding rules and recent third-party OAuth consents.</span></li>
+                <li><span class="check-list__icon" aria-hidden="true">✓</span><span>Move DMARC beyond monitoring toward <code>quarantine</code> or <code>reject</code>.</span></li>
+              </ul>
+              <div class="btn-group">
+                <button type="button" class="btn btn-secondary btn-sm" data-open-article="email-security-mfa-dmarc">Open Article</button>
+                <a href="email-security.html" class="btn-ghost">Email Security →</a>
+              </div>
+            </article>
+
+            <article class="briefing-step" data-stage="3">
+              <span class="briefing-step__num">STAGE 04 · PUBLIC SHOPFRONT DEFENCE</span>
+              <h3>Eliminating Silent CMS &amp; Plugin Exposure</h3>
+              <ul class="check-list" style="margin: 12px 0 14px;">
+                <li><span class="check-list__icon" aria-hidden="true">✓</span><span>Remove deactivated plugins and orphaned staging directories completely.</span></li>
+                <li><span class="check-list__icon" aria-hidden="true">✓</span><span>Protect CMS admin portals with MFA and strict role least privilege.</span></li>
+                <li><span class="check-list__icon" aria-hidden="true">✓</span><span>Enforce HTTPS, HSTS, and modern browser security headers.</span></li>
+              </ul>
+              <div class="btn-group">
+                <button type="button" class="btn btn-secondary btn-sm" data-open-article="wordpress-website-hardening">Open Article</button>
+                <a href="website-security.html" class="btn-ghost">Website Security →</a>
+              </div>
+            </article>
+
+            <article class="briefing-step" data-stage="4">
+              <span class="briefing-step__num">STAGE 05 · CONTINUITY PROOF</span>
+              <h3>Why Sync Tools Never Replace Tested Recovery</h3>
+              <ul class="check-list" style="margin: 12px 0 14px;">
+                <li><span class="check-list__icon" aria-hidden="true">✓</span><span>Separate backup console logins from everyday IT administrator accounts.</span></li>
+                <li><span class="check-list__icon" aria-hidden="true">✓</span><span>Apply immutable retention locks on critical databases and SaaS archives.</span></li>
+                <li><span class="check-list__icon" aria-hidden="true">✓</span><span>Measure quarterly restore drills against real RTO and RPO targets.</span></li>
+              </ul>
+              <div class="btn-group">
+                <button type="button" class="btn btn-secondary btn-sm" data-open-article="backup-321-testing">Open Article</button>
+                <a href="backup-data-protection.html" class="btn-ghost">Backup Protection →</a>
+              </div>
+            </article>
+
+            <article class="briefing-step" data-stage="5">
+              <span class="briefing-step__num">STAGE 06 · SHARED RESPONSIBILITY</span>
+              <h3>Securing Identity &amp; Storage Across Cloud Tenants</h3>
+              <ul class="check-list" style="margin: 12px 0 14px;">
+                <li><span class="check-list__icon" aria-hidden="true">✓</span><span>Remove wildcard permissions across IAM roles and app registrations.</span></li>
+                <li><span class="check-list__icon" aria-hidden="true">✓</span><span>Block unintended public access on object storage buckets and snapshots.</span></li>
+                <li><span class="check-list__icon" aria-hidden="true">✓</span><span>Audit guest external sharing links and retain central audit logs.</span></li>
+              </ul>
+              <div class="btn-group">
+                <button type="button" class="btn btn-secondary btn-sm" data-open-article="cloud-security-sme">Open Article</button>
+                <a href="advanced-cybersecurity.html" class="btn-ghost">Advanced Security →</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Complete 12-Article Insights Library -->
+    <section class="section" id="insightsLibrary">
+      <div class="container">
+        <div class="section-header" data-reveal="fade-up">
+          <div>
+            <span class="eyebrow">Full Library · 12 Articles</span>
+            <h2>Complete Australian <span class="serif-accent">Insights Archive</span></h2>
+          </div>
+          <p class="lead">Filter by topic and click any briefing to read full practical guidance and actionable checklists.</p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter insights by category">
+          <button type="button" class="filter-pill is-active" data-filter="All" aria-pressed="true">All (12)</button>
+          <button type="button" class="filter-pill" data-filter="Essential Eight & GRC" aria-pressed="false">Essential Eight &amp; GRC</button>
+          <button type="button" class="filter-pill" data-filter="Website & Cloud" aria-pressed="false">Website &amp; Cloud</button>
+          <button type="button" class="filter-pill" data-filter="Email & Phishing" aria-pressed="false">Email &amp; Phishing</button>
+          <button type="button" class="filter-pill" data-filter="Testing & Recovery" aria-pressed="false">Testing &amp; Recovery</button>
+        </div>
+
+        <div class="grid-3" id="articlesGrid"></div>
+
+        <div class="callout" style="margin-top: 42px;" data-reveal="fade-up">
+          <div class="callout__badge" aria-hidden="true">i</div>
+          <div>
+            <strong style="color: var(--gold-bright); display: block; margin-bottom: 4px;">General Information Disclaimer</strong>
+            <p class="text-muted" style="margin: 0; font-size: 0.9rem;">
+              Articles published by Gravitric provide general educational guidance for Australian businesses and do not constitute legal advice, a formal compliance audit, or a guarantee of security outcomes. Always scope technical changes against your live systems or <a href="contact.html" style="color: var(--gold-bright); text-decoration: underline;">book a consultation</a>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Interactive Article Reader Modal -->
+  <div class="modal-backdrop" id="articleModal" role="dialog" aria-modal="true" aria-labelledby="articleModalTitle" aria-hidden="true">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="articleModalClose" aria-label="Close article reader">✕</button>
+      <div id="articleModalBody"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><img src="./assets/images/gravitric-logo.png" alt="Gravitric logo" class="footer-logo" width="150" height="150"><p class="text-muted" style="max-width: 34ch; font-size: 0.92rem;">Technology, secure web development, cloud solutions, business automation, and practical cybersecurity advisory serving Australian businesses remotely.</p><p class="mono-tag" style="margin-top: 10px;">Mon–Fri · 9:00 AM – 5:30 PM AEST/AEDT</p></div>
+        <div><p class="footer-heading">Company</p><ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="about-us.html">About Us &amp; Team</a></li><li><a href="industries.html">Industries</a></li><li><a href="blogs.html">Blogs &amp; Insights</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
+        <div><p class="footer-heading">Cybersecurity Services</p><ul class="footer-links"><li><a href="cybersecurity-services.html">Cybersecurity Hub</a></li><li><a href="website-security.html">Website &amp; WordPress Security</a></li><li><a href="email-security.html">Business Email Security</a></li><li><a href="vulnerability-assessment.html">Vulnerability Assessment</a></li><li><a href="backup-data-protection.html">Backup &amp; Data Protection</a></li><li><a href="security-awareness.html">Security Awareness Training</a></li><li><a href="advanced-cybersecurity.html">Advanced Cybersecurity</a></li></ul></div>
+        <div><p class="footer-heading">Governance &amp; Legal</p><ul class="footer-links"><li><a href="legal.html">Legal &amp; Compliance</a></li><li><a href="legal.html#disclaimer">Security Service Disclaimer</a></li><li><a href="legal.html#privacy">Privacy Act 1988 Summary</a></li><li><a href="legal.html#scope">Authorisation &amp; Scope Policy</a></li></ul></div>
+      </div>
+      <div class="footer-disclaimer"><strong>Security Service Disclaimer:</strong> Security assessments, testing, and advisory services are conducted only on assets and environments authorised in writing by the client. Gravitric does not claim ISO/IEC 27001 certification, 24/7 SOC monitoring, formal Essential Eight assessor status, or guaranteed protection against cyber threats. Advanced engagements are available through specialist delivery partners where required.</div>
+      <div class="footer-bottom"><span>© 2026 Gravitric. Serving Australian businesses. ABN: [Insert ABN].</span><a href="legal.html">Privacy, Compliance &amp; Disclaimer</a></div>
+    </div>
+  </footer>
+  <script src="./assets/js/main.js"></script>
+  <script src="./assets/js/blogs.js"></script>
+</body>
+</html>

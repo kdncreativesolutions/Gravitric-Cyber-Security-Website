@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us &amp; Our Team | Gravitric Cybersecurity Australia</title>
+  <meta name="description" content="Technology, creativity and security working together at Gravitric. Meet our Australian leadership and specialist team delivering practical web, cloud, and cybersecurity services.">
+  <link rel="icon" type="image/png" href="./assets/images/gravitric-mark.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Gravitric",
+    "url": "https://gravitric.com.au",
+    "description": "About Gravitric — Australian technology, secure development, cloud, and cybersecurity consultancy combining practical engineering with responsible security advisory.",
+    "areaServed": "AU"
+  }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div class="scroll-progress" aria-hidden="true"><div class="scroll-progress__bar" id="scrollProgressBar"></div></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-lockup" aria-label="Gravitric Home">
+        <img src="./assets/images/gravitric-mark.png" alt="" class="brand-lockup__mark" width="36" height="36">
+        <span class="brand-lockup__wordmark">GRAVITRIC</span>
+      </a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="about-us.html" class="nav-link" aria-current="page">About Us</a></li>
+          <li class="nav-item" data-dropdown>
+            <button type="button" class="nav-link nav-dropdown-trigger" aria-expanded="false" aria-controls="servicesMegaMenu">
+              Services
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="mega-menu" id="servicesMegaMenu" role="region" aria-label="Cybersecurity Services">
+              <div class="mega-menu__header">
+                <span class="mono-tag">Cybersecurity &amp; Advisory</span>
+                <a href="cybersecurity-services.html" class="btn-ghost">View All Services →</a>
+              </div>
+              <div class="mega-menu__grid">
+                <a href="cybersecurity-services.html" class="mega-link"><span class="mega-link__title">Cybersecurity Services Hub</span><span class="mega-link__desc">Full risk-reduction roadmap and engagement process.</span></a>
+                <a href="website-security.html" class="mega-link"><span class="mega-link__title">Website &amp; WordPress Security</span><span class="mega-link__desc">Hardening, TLS headers, CMS &amp; plugin risk reviews.</span></a>
+                <a href="email-security.html" class="mega-link"><span class="mega-link__title">Business Email Security</span><span class="mega-link__desc">Microsoft 365, Google Workspace, MFA, SPF, DKIM &amp; DMARC.</span></a>
+                <a href="vulnerability-assessment.html" class="mega-link"><span class="mega-link__title">Vulnerability Assessment</span><span class="mega-link__desc">Scoped scanning, validation &amp; prioritised remediation.</span></a>
+                <a href="backup-data-protection.html" class="mega-link"><span class="mega-link__title">Backup &amp; Data Protection</span><span class="mega-link__desc">Immutable storage, restore testing, RTO &amp; RPO planning.</span></a>
+                <a href="security-awareness.html" class="mega-link"><span class="mega-link__title">Security Awareness Training</span><span class="mega-link__desc">Practical phishing &amp; BEC coaching for Australian teams.</span></a>
+                <a href="advanced-cybersecurity.html" class="mega-link"><span class="mega-link__title">Advanced Cybersecurity &amp; Pentesting</span><span class="mega-link__desc">Penetration testing, cloud security &amp; GRC readiness.</span></a>
+              </div>
+            </div>
+          </li>
+          <li class="nav-item"><a href="industries.html" class="nav-link">Industries</a></li>
+          <li class="nav-item"><a href="blogs.html" class="nav-link">Blogs</a></li>
+          <li class="nav-item"><a href="faq.html" class="nav-link">FAQ</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <a href="contact.html" class="btn btn-primary btn-sm">Book Consultation</a>
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer__backdrop" id="drawerBackdrop"></div>
+    <aside class="mobile-drawer__panel" aria-label="Mobile Navigation">
+      <div class="mobile-drawer__top">
+        <span class="brand-lockup__wordmark">GRAVITRIC</span>
+        <button type="button" class="nav-toggle" style="display:inline-flex" id="drawerClose" aria-label="Close menu">✕</button>
+      </div>
+      <ul class="mobile-drawer__list">
+        <li><a href="index.html" class="mobile-drawer__link">Home</a></li>
+        <li><a href="about-us.html" class="mobile-drawer__link" aria-current="page">About Us</a></li>
+        <li>
+          <a href="cybersecurity-services.html" class="mobile-drawer__link">Cybersecurity Services</a>
+          <div class="mobile-drawer__sub">
+            <a href="website-security.html">Website &amp; WordPress Security</a>
+            <a href="email-security.html">Business Email Security</a>
+            <a href="vulnerability-assessment.html">Vulnerability Assessment</a>
+            <a href="backup-data-protection.html">Backup &amp; Data Protection</a>
+            <a href="security-awareness.html">Security Awareness Training</a>
+            <a href="advanced-cybersecurity.html">Advanced Cybersecurity &amp; Pentesting</a>
+          </div>
+        </li>
+        <li><a href="industries.html" class="mobile-drawer__link">Industries</a></li>
+        <li><a href="blogs.html" class="mobile-drawer__link">Blogs &amp; Insights</a></li>
+        <li><a href="faq.html" class="mobile-drawer__link">FAQ</a></li>
+        <li><a href="contact.html" class="mobile-drawer__link">Contact</a></li>
+        <li><a href="legal.html" class="mobile-drawer__link">Legal &amp; Compliance</a></li>
+      </ul>
+      <a href="contact.html" class="btn btn-primary" style="margin-top:auto;">Book a Security Consultation</a>
+    </aside>
+  </div>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero-subpage">
+      <div class="container hero-subpage__grid">
+        <div>
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a> <span>/</span> <span>About Us</span>
+          </nav>
+          <span class="eyebrow hero-animate">About Gravitric</span>
+          <h1 class="hero-animate hero-animate-d1">Technology, Creativity and Security Working <span class="serif-accent">Together</span></h1>
+          <p class="lead hero-animate hero-animate-d2">
+            Technology, creativity and security working together defines how Gravitric builds and protects Australian digital businesses. Rather than treating cybersecurity as an afterthought, we unite secure web engineering, cloud clarity, and pragmatic risk reduction under one roof.
+          </p>
+        </div>
+        <div class="hero-animate hero-animate-d2">
+          <div style="border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--border-gold); aspect-ratio: 4/3; box-shadow: var(--shadow-obsidian);">
+            <img src="./assets/images/about-studio.png" alt="Gravitric modern dark architectural studio and advisory workspace" style="width:100%; height:100%; object-fit:cover;">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section class="section">
+      <div class="container grid-2">
+        <article class="card card--gold" data-reveal="slide-left">
+          <span class="card__index">OUR MISSION</span>
+          <h2>Practical Resilience for Everyday Operations</h2>
+          <p class="text-muted">
+            To help Australian small and mid-sized organisations adopt modern websites, cloud systems, and automation with confidence — backed by honest, proportional security controls that teams can actually maintain.
+          </p>
+        </article>
+        <article class="card" data-reveal="slide-right">
+          <span class="card__index">OUR VISION</span>
+          <h2>Where Engineering Craft Meets Responsible Defence</h2>
+          <p class="text-muted">
+            A digital economy across Australia where growing businesses enjoy the same architectural discipline, transparency, and calm incident preparedness traditionally reserved for large enterprises.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- What We Stand For -->
+    <section class="section section--slate">
+      <div class="container">
+        <div class="section-header" data-reveal="fade-up">
+          <div>
+            <span class="eyebrow">Core Principles</span>
+            <h2>What We <span class="serif-accent">Stand For</span></h2>
+          </div>
+          <p class="lead">Five non-negotiable values guiding every code commit, tenant review, and client briefing.</p>
+        </div>
+
+        <div class="grid-3" data-scroll-sequence>
+          <article class="card" data-seq-item>
+            <span class="card__index">01</span>
+            <h3>Integrity</h3>
+            <p class="text-muted">Straight answers, transparent scope boundaries, and honest reporting without inflated severity scores or fear-based upselling.</p>
+          </article>
+          <article class="card" data-seq-item>
+            <span class="card__index">02</span>
+            <h3>Responsible Security</h3>
+            <p class="text-muted">All assessments are executed strictly on environments authorised in writing, protecting business continuity throughout testing.</p>
+          </article>
+          <article class="card" data-seq-item>
+            <span class="card__index">03</span>
+            <h3>Practical Innovation</h3>
+            <p class="text-muted">Modern web, cloud, and automation solutions built with clean defaults so security enables growth rather than blocking it.</p>
+          </article>
+          <article class="card" data-seq-item>
+            <span class="card__index">04</span>
+            <h3>Collaboration</h3>
+            <p class="text-muted">Working directly alongside your founders, operations leads, developers, and IT support to turn findings into finished fixes.</p>
+          </article>
+          <article class="card" data-seq-item>
+            <span class="card__index">05</span>
+            <h3>Continuous Improvement</h3>
+            <p class="text-muted">Threats evolve quietly; we help establish steady patching, backup testing, and awareness habits that compound over time.</p>
+          </article>
+          <article class="card card--gold" data-seq-item>
+            <span class="card__index">AUSTRALIAN CONTEXT</span>
+            <h3>Commitment to Australian Clients</h3>
+            <p class="text-muted">Aligned with Australian Signals Directorate (ASD) Essential Eight guidance and Privacy Act 1988 principles, delivered remotely during AEST/AEDT hours.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXTRA TEAMS SECTION: Our Leadership & Specialist Team -->
+    <section class="section" id="team">
+      <div class="container">
+        <div class="section-header" data-reveal="fade-up">
+          <div>
+            <span class="eyebrow">Meet Our Team</span>
+            <h2>Our Leadership &amp; <span class="serif-accent">Specialist Team</span></h2>
+          </div>
+          <p class="lead">
+            Senior architects, engineers, and client advisors collaborating remotely across Australia — supported by vetted specialist delivery partners when deep offensive testing or niche compliance scope is required.
+          </p>
+        </div>
+
+        <div class="team-grid" data-scroll-sequence>
+          <article class="team-card" data-seq-item>
+            <div class="team-card__media">
+              <img src="./assets/images/team-1.png" alt="Portrait of Lachlan Mercer, Principal Security Architect" loading="lazy">
+            </div>
+            <div class="team-card__body">
+              <span class="team-card__role">Principal Security Architect</span>
+              <h3>Lachlan Mercer</h3>
+              <p class="team-card__bio">Leads threat architecture, scoping governance, and ASD Essential Eight readiness roadmaps for Australian SMEs and multi-site operators.</p>
+              <div class="team-card__tags">
+                <span class="chip">Architecture</span>
+                <span class="chip">Essential Eight</span>
+                <span class="chip">AEST Remote</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="team-card" data-seq-item>
+            <div class="team-card__media">
+              <img src="./assets/images/team-2.png" alt="Portrait of Claire Donovan, Lead Web and Application Security Engineer" loading="lazy">
+            </div>
+            <div class="team-card__body">
+              <span class="team-card__role">Lead Web &amp; App Security Engineer</span>
+              <h3>Claire Donovan</h3>
+              <p class="team-card__bio">Specialises in secure web builds, WordPress hardening, HTTP security headers, and manual validation of external application exposures.</p>
+              <div class="team-card__tags">
+                <span class="chip">Web Hardening</span>
+                <span class="chip">OWASP</span>
+                <span class="chip">Secure Dev</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="team-card" data-seq-item>
+            <div class="team-card__media">
+              <img src="./assets/images/team-3.png" alt="Portrait of Daniel Koster, Cloud and Microsoft 365 Specialist" loading="lazy">
+            </div>
+            <div class="team-card__body">
+              <span class="team-card__role">Cloud &amp; Microsoft 365 Specialist</span>
+              <h3>Daniel Koster</h3>
+              <p class="team-card__bio">Oversees Microsoft 365 &amp; Google Workspace email authentication (SPF, DKIM, DMARC), identity controls, and immutable backup design.</p>
+              <div class="team-card__tags">
+                <span class="chip">M365 &amp; Cloud</span>
+                <span class="chip">DMARC / MFA</span>
+                <span class="chip">Continuity</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="team-card" data-seq-item>
+            <div class="team-card__media">
+              <img src="./assets/images/team-4.png" alt="Portrait of Tessa Halstead, GRC and Client Advisory Lead" loading="lazy">
+            </div>
+            <div class="team-card__body">
+              <span class="team-card__role">GRC &amp; Client Advisory Lead</span>
+              <h3>Tessa Halstead</h3>
+              <p class="team-card__bio">Guides executive reporting, security awareness coaching, Privacy Act readiness workflows, and coordination with specialist delivery partners.</p>
+              <div class="team-card__tags">
+                <span class="chip">Privacy Act</span>
+                <span class="chip">Training</span>
+                <span class="chip">Advisory</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="callout callout--cyan" style="margin-top: 32px;" data-reveal="fade-up">
+          <div class="callout__badge" aria-hidden="true">◈</div>
+          <div>
+            <strong style="color: var(--text-primary); display: block; margin-bottom: 4px;">Transparent Partner Model for Specialist Assessments</strong>
+            <p class="text-muted" style="margin: 0;">
+              When clients require deep manual penetration testing, red-team exercises, or formal external readiness verification beyond day-to-day hardening, advanced engagements are available through specialist delivery partners where required — managed seamlessly under one clear scope.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section section--compact">
+      <div class="container">
+        <div class="cta-band" data-reveal="scale-in">
+          <div>
+            <span class="eyebrow">Work With Us</span>
+            <h2>Speak Directly With Our <span class="serif-accent">Australian Advisory Team</span></h2>
+            <p class="lead">Tell us what you are building or protecting, and we will map a clear, realistic next step.</p>
+          </div>
+          <div class="btn-group">
+            <a href="contact.html" class="btn btn-primary">Book a Consultation</a>
+            <a href="cybersecurity-services.html" class="btn btn-secondary">View Services</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="./assets/images/gravitric-logo.png" alt="Gravitric logo" class="footer-logo" width="150" height="150">
+          <p class="text-muted" style="max-width: 34ch; font-size: 0.92rem;">Technology, secure web development, cloud solutions, business automation, and practical cybersecurity advisory serving Australian businesses remotely.</p>
+          <p class="mono-tag" style="margin-top: 10px;">Mon–Fri · 9:00 AM – 5:30 PM AEST/AEDT</p>
+        </div>
+        <div>
+          <p class="footer-heading">Company</p>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about-us.html">About Us &amp; Team</a></li>
+            <li><a href="industries.html">Industries</a></li>
+            <li><a href="blogs.html">Blogs &amp; Insights</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-heading">Cybersecurity Services</p>
+          <ul class="footer-links">
+            <li><a href="cybersecurity-services.html">Cybersecurity Hub</a></li>
+            <li><a href="website-security.html">Website &amp; WordPress Security</a></li>
+            <li><a href="email-security.html">Business Email Security</a></li>
+            <li><a href="vulnerability-assessment.html">Vulnerability Assessment</a></li>
+            <li><a href="backup-data-protection.html">Backup &amp; Data Protection</a></li>
+            <li><a href="security-awareness.html">Security Awareness Training</a></li>
+            <li><a href="advanced-cybersecurity.html">Advanced Cybersecurity</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-heading">Governance &amp; Legal</p>
+          <ul class="footer-links">
+            <li><a href="legal.html">Legal &amp; Compliance</a></li>
+            <li><a href="legal.html#disclaimer">Security Service Disclaimer</a></li>
+            <li><a href="legal.html#privacy">Privacy Act 1988 Summary</a></li>
+            <li><a href="legal.html#scope">Authorisation &amp; Scope Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-disclaimer">
+        <strong>Security Service Disclaimer:</strong> Security assessments, testing, and advisory services are conducted only on assets and environments authorised in writing by the client. Gravitric does not claim ISO/IEC 27001 certification, 24/7 SOC monitoring, formal Essential Eight assessor status, or guaranteed protection against cyber threats. Advanced engagements are available through specialist delivery partners where required.
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Gravitric. Serving Australian businesses. ABN: [Insert ABN].</span>
+        <a href="legal.html">Privacy, Compliance &amp; Disclaimer</a>
+      </div>
+    </div>
+  </footer>
+  <script src="./assets/js/main.js"></script>
+</body>
+</html>
